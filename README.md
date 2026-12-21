@@ -9,8 +9,18 @@ This repository contains the code and codebooks for
 4. ONT analysis
 5. Figure visualizations
 
-## License
+## Repository layout
 
+```
+.
+├── 4_digit_consensus/            # R code for generation 4 digit consensus.
+├── HLAguide_Shiny/                  # R code for shiny app. This will not be runnable because of too many dependencies. 
+├── TotalAblation/            # Jupyter notebook for total ablation results generation - this will not be runnable. Just a log. 
+├── CRISPRscreen/          #  Simple code for analysis and figure generation of CRISPR screening data in class I and class II HLA. 
+└── LongReadAnalysis/                # Simple code for analysis and figure generation for long read analysis.  
+```
+
+## License
 Code in this repository is freely released under the standard MIT license. 
 
 ## HLAguide is web-accessible at https://research.cchmc.org/hlaguide/
